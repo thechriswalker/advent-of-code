@@ -216,7 +216,7 @@ func solve1(input string) int {
 
 // Implement Solution to Problem 2
 func solve2(input string) int {
-	panic("part 2 unsolved)
+	panic("part 2 unsolved")
 }
 `))
 

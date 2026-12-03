@@ -403,6 +403,10 @@ func (v V2) EuclideanDistance(other V2) float64 {
 	return math.Sqrt(dx*dx + dy*dy)
 }
 
+func (v V2) RotateRight() V2 {
+	return V2{-v.Y, v.X}
+}
+
 func abs(x int) int {
 	if x < 0 {
 		return -x
