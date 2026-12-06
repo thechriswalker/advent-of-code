@@ -392,6 +392,9 @@ type V2 struct {
 func (v V2) Add(o V2) V2 {
 	return V2{v.X + o.X, v.Y + o.Y}
 }
+func (v V2) Sub(o V2) V2 {
+	return V2{v.X - o.X, v.Y - o.Y}
+}
 
 func (v V2) ManhattanDistance(o V2) int {
 	return abs(v.X-o.X) + abs(v.Y-o.Y)
